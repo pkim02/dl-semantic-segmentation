@@ -2,6 +2,8 @@
 
 Portfolio project by `@pkim02`.
 
+**Implementation proof:** see [IMPLEMENTATION.md](IMPLEMENTATION.md) for the FCN-style dense prediction pipeline, upsampling weights, mIoU evaluation, and custom `MySegModel` variant.
+
 ## Project Goal
 
 A semantic segmentation project implementing FCN-style dense prediction and a custom segmentation model in PyTorch.
